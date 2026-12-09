@@ -106,7 +106,7 @@ docs/                     notes, images
 
 ## Attribution
 
-The plate geometry in `mechanics/derived-from-thorlabs/` is based on the publicly available CAD model of the **Thorlabs KM200S** kinematic mirror mount and was modified for this project (sensor pockets, magnet seats, cable channels, removed engraving). Thorlabs is not affiliated with or endorsing this project. *KM200S* is a product designation of Thorlabs, Inc.
+The plate geometry in `hardware/cad` is based on the publicly available CAD model of the **Thorlabs KM200S** kinematic mirror mount and was modified for this project (sensor pockets, magnet seats, cable channels, removed engraving). Thorlabs is not affiliated with or endorsing this project. *KM200S* is a product designation of Thorlabs, Inc.
 
 These files are **not** covered by the license of this repository. All other files (electronics, firmware, analysis) are my own work.
 
@@ -119,4 +119,4 @@ Except for `mechanics/derived-from-thorlabs/`, see [Attribution](#attribution).
 
 ---
 
-*Lukas Filipon · B.Sc. Physics, Karlsruhe Institute of Technology (KIT)*
+*Lukas Filipon*
